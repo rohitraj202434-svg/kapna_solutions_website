@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="keywords" content="CFO Advisory, Technology for Finance, ERP Consulting, ESG, Sustainability, Fractional CFO, Singapore, SME consulting, Finance Transformation">
+<meta property="og:title" content="Kapna Advisory | Strategy in Balance. Growth with Clarity.">
+<meta property="og:description" content="Strategic CFO advisory, ERP enablement, and sustainability consulting for SMEs and corporates in Singapore.">
+<meta property="og:image" content="https://kapnaadvisory.com/images/og-cover.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapna Advisory - Strategy in Balance. Growth with Clarity.</title>
+    <link rel="icon" type="image/png" href="/logo.jpg">
+    <meta name="description"
+        content="Strategic CFO advisory, digital transformation, and sustainable growth solutions for your business.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Back to Top Button -->
+<button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">↑</button>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo-container" onclick="navigateTo('home'); return false;">
+                    <!-- <div class="logo-icon">K</div> -->
+                    <span class="logo-brand">
+                        <img src="brand.jpg" alt="kapna Advisory Logo">
+                    </span>
+                </a>
+
+                <nav id="desktopNav">
+                    <a href="#" onclick="navigateTo('home'); return false;" class="nav-link" data-page="home">Home</a>
+                    <a href="#" onclick="navigateTo('about'); return false;" class="nav-link"
+                        data-page="about">About</a>
+                    <a href="#" onclick="navigateTo('services'); return false;" class="nav-link"
+                        data-page="services">Services</a>
+                    <a href="#" onclick="navigateTo('insights'); return false;" class="nav-link"
+                        data-page="insights">Insights</a>
+                    <!-- <a href="#" onclick="navigateTo('contact'); return false;" class="nav-link" data-page="contact">Contact</a> -->
+                </nav>
+
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <a href="#" onclick="navigateTo('contact'); return false;" class="btn" style="display: none;"
+                        id="desktopCTA">Contact Us</a>
+                    <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                        <svg class="icon" id="menuIcon" viewBox="0 0 24 24">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                        <svg class="icon" id="closeIcon" style="display: none;" viewBox="0 0 24 24">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="mobile-nav" id="mobileNav">
+                <a href="#" onclick="navigateTo('home'); toggleMobileMenu(); return false;" class="nav-link mob-nav">Home</a>
+                <a href="#" onclick="navigateTo('about'); toggleMobileMenu(); return false;" class="nav-link mob-nav">About</a>
+                <a href="#" onclick="navigateTo('services'); toggleMobileMenu(); return false;"
+                    class="nav-link mob-nav">Services</a>
+                <a href="#" onclick="navigateTo('insights'); toggleMobileMenu(); return false;"
+                    class="nav-link mob-nav">Insights</a>
+                <!-- <a href="#" onclick="navigateTo('contact'); toggleMobileMenu(); return false;" class="nav-link">Contact</a> -->
+                <a href="#" onclick="navigateTo('contact'); toggleMobileMenu(); return false;" class="btn">Contact
+                    Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="homePage" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>
+                            Strategy in <span class="text-gradient-primary">Balance</span>.<br>
+                            Growth with <span class="text-gradient-accent">Clarity</span>.
+                        </h1>
+                        <p>Strategic CFO advisory, digital transformation, and sustainable growth solutions for your
+                            business.</p>
+
+                        <div class="hero-buttons">
+                            <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">
+                                Contact Us
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="#" onclick="navigateTo('services'); return false;"
+                                class="btn btn-lg btn-outline">Learn More</a>
+                        </div>
+
+                        <!-- <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-value">19+</div>
+                                <div class="stat-label">Years of Experience</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">100+</div>
+                                <div class="stat-label">Clients Served</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">1000+</div>
+                                <div class="stat-label">Training Hours</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">95%</div>
+                                <div class="stat-label">Success Rate</div>
+                            </div>
+                        </div> -->
+                    </div>
+
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop"
+                            alt="Kapna Advisory - Strategic Business Advisory">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="bg-secondary">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Core Services</h2>
+                    <p class="section-subtitle">Integrated expertise to accelerate your business growth.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="12" y1="8" x2="12" y2="16"></line>
+                                <line x1="8" y1="12" x2="16" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">CFO Advisory & Fractional CFO</h3>
+                        <p class="card-description">Strategic financial leadership and planning for sustainable growth.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>Financial Planning & Analysis</span></li>
+                            <li><span class="feature-dot"></span><span>Fundraising & Investment Strategy</span></li>
+                            <li><span class="feature-dot"></span><span>Cash Flow Management</span></li>
+                            <li><span class="feature-dot"></span><span>Financial Risk Assessment</span></li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%;">
+                            <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">
+                                Learn More
+
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6m-9-9h6m6 0h6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">ERP Consulting & Implementation</h3>
+                        <p class="card-description">Digital transformation through strategic ERP solutions.</p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>ERP System Selection</span></li>
+                            <li><span class="feature-dot"></span><span>Implementation & Rollout</span></li>
+                            <li><span class="feature-dot"></span><span>Process Optimization</span></li>
+                            <li><span class="feature-dot"></span><span>Post-Implementation Support</span></li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%;">
+                            <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">
+                                Learn More
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Sustainability & ESG Advisory</h3>
+                        <p class="card-description">Navigate ESG compliance and build sustainable business practices.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>ESG Reporting & Compliance</span></li>
+                            <li><span class="feature-dot"></span><span>IFRS S1/S2 Implementation</span></li>
+                            <li><span class="feature-dot"></span><span>Sustainability Framework</span></li>
+                            <li><span class="feature-dot"></span><span>Impact Measurement</span></li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%;">
+                            <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">
+                                Learn More
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Corporate Training & Workshops</h3>
+                        <p class="card-description">Upskill your teams with future-ready capabilities.</p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>Finance Leadership Training</span></li>
+                            <li><span class="feature-dot"></span><span>Digital Transformation</span></li>
+                            <li><span class="feature-dot"></span><span>Employability Skills</span></li>
+                            <li><span class="feature-dot"></span><span>Custom Workshops</span></li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%;">
+                            <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">
+                                Learn More
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                        </button>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="#" onclick="navigateTo('services'); return false;" class="btn btn-lg btn-outline">
+                        View All Services
+                        <svg class="icon" viewBox="0 0 24 24">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section>
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr; gap: 4rem; align-items: center;">
+                    <div>
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">Why Choose Kapna
+                            Advisory?</h2>
+                        <p style="font-size: 1.125rem; color: var(--muted-foreground); margin-bottom: 2rem;">
+                            Professional consulting expertise focused on delivering practical solutions and sustainable
+                            results.
+                        </p>
+
+                        <div class="differentiators-grid">
+                            <div class="differentiator-item">
+                                <div class="diff-icon">
+                                    <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                </div>
+                                <div class="diff-content">
+                                    <h3>Client-Focused Approach</h3>
+                                    <p>Tailored solutions designed for your business needs</p>
+                                </div>
+                            </div>
+
+                            <div class="differentiator-item">
+                                <div class="diff-icon">
+                                    <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                        <polyline points="17 6 23 6 23 12"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="diff-content">
+                                    <h3>Proven Expertise</h3>
+                                    <p>Professional-grade consulting with practical results</p>
+                                </div>
+                            </div>
+
+                            <div class="differentiator-item">
+                                <div class="diff-icon">
+                                    <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                    </svg>
+                                </div>
+                                <div class="diff-content">
+                                    <h3>Technology led solutions </h3>
+                                    <p>Empowering businesses with CFO Expertise, digital tools and measurable results </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <a href="#" onclick="navigateTo('about'); return false;"
+                                class="btn btn-lg btn-outline">Learn More About Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-card card" style="padding: 3rem;">
+                    <h2>Stay Ahead with Kapna Advisory Insights</h2>
+                    <p>Get insights on finance, strategy, and digital transformation.</p>
+                   <form  style="max-width: 500px; margin: 0 auto;" action="https://api.web3forms.com/submit" method="POST"> 
+  <input type="hidden" name="access_key" value="9eee4b50-2c9e-44e7-957b-7d361f1cd41a">
+  
+  <input class="newsletter-input" type="email" name="email" placeholder="Your email" required>
+  
+  <button type="submit"
+    class="btn"
+    style="padding: 0.5rem 1rem; font-size: 0.875rem;"
+  >Subscribe</button>
+</form>
+                    <p class="newsletter-disclaimer">No spam. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="aboutPage" class="page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 1rem;">
+                        About <span class="text-gradient-primary">Kapna Advisory</span>
+                    </h1>
+                    <p style="font-size: 1.5rem; color: var(--muted-foreground);">
+                        Helping businesses grow sustainably, transform digitally, and prepare future-ready talent.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Vision -->
+        <section>
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr; gap: 3rem;">
+                    <div class="card" style="padding: 2rem;">
+                        <h3
+                            style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="width: 32px; height: 32px; stroke: var(--primary);"
+                                viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            Our Mission
+                        </h3>
+                        <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.8;">
+                            To enable businesses to compete effectively and grow sustainably through strategic advisory,
+                            digital transformation, and capability building.
+                        </p>
+                    </div>
+
+                    <div class="card" style="padding: 2rem;">
+                        <h3
+                            style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="width: 32px; height: 32px; stroke: var(--primary);"
+                                viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                            Our Vision
+                        </h3>
+                        <p style="font-size: 1.125rem; color: var(--muted-foreground); line-height: 1.8;">
+                            To be a trusted strategic partner, recognized for delivering transformational business
+                            outcomes through regional insights and practical expertise.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leadership -->
+        <section class="bg-secondary">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Leadership</h2>
+                    <p class="section-subtitle">Experienced professionals dedicated to your success</p>
+                </div>
+
+                <div class="card" style="max-width: 800px; margin: 0 auto; padding: 3rem; text-align: center;">
+                    <div
+                        style="width: 128px; height: 128px; border-radius: 50%; margin: 0 auto 1.5rem; display: flex; align-items: center; justify-content: center;">
+                        <span style="color: white; font-size: 3rem; font-weight: bold;">
+                            <img src="logo.jpg" alt="logo">
+                        </span>
+                    </div>
+                    <p style="font-size: 1.125rem; color: var(--muted-foreground); margin-bottom: 2rem;">
+                        Led by experienced professionals with regional CFO expertise and consulting background.
+                    </p>
+                    <div
+                        style="display: grid; grid-template-columns: 1fr; gap: 1rem; max-width: 600px; margin: 0 auto;">
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Consulting expertise</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Regional CFO experience</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>ERP implementation</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>ESG and sustainability</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Corporate training</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg class="icon" style="stroke: var(--primary); flex-shrink: 0;" viewBox="0 0 24 24">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                            <span>Growth strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Timeline -->
+        <!-- <section>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Journey</h2>
+                    <p class="section-subtitle">Building expertise to deliver results</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">1</div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2005-2015</div>
+                            <h3 class="timeline-title">Consulting Foundation</h3>
+                            <p class="timeline-description">Built expertise in financial advisory and corporate consulting.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">2</div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2015-2020</div>
+                            <h3 class="timeline-title">Regional CFO Leadership</h3>
+                            <p class="timeline-description">Drove growth and transformation across ASEAN.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">3</div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2020-2023</div>
+                            <h3 class="timeline-title">Digital Transformation</h3>
+                            <p class="timeline-description">Led ERP implementations and digital initiatives.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">4</div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2024</div>
+                            <h3 class="timeline-title">Kapna Advisory Founded</h3>
+                            <p class="timeline-description">Established to deliver professional consulting expertise.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Values -->
+        <section class="bg-secondary">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Values</h2>
+                    <p class="section-subtitle">The principles that guide everything we do</p>
+                </div>
+
+                <div class="values-grid">
+                    <div class="card value-card">
+                        <div class="value-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Strategic Focus</h3>
+                        <p style="color: var(--muted-foreground);">Balanced strategies that drive sustainable growth.
+                        </p>
+                    </div>
+
+                    <div class="card value-card">
+                        <div class="value-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Client Partnership
+                        </h3>
+                        <p style="color: var(--muted-foreground);">Collaborative approach tailored to your business
+                            needs.</p>
+                    </div>
+
+                    <div class="card value-card">
+                        <div class="value-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Excellence</h3>
+                        <p style="color: var(--muted-foreground);">Professional expertise with practical results.</p>
+                    </div>
+
+                    <div class="card value-card">
+                        <div class="value-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path
+                                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Regional Insight</h3>
+                        <p style="color: var(--muted-foreground);">Deep experience across ASEAN markets.</p>
+                    </div>
+
+                    <div class="card value-card">
+                        <div class="value-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path>
+                                <line x1="16" y1="8" x2="2" y2="22"></line>
+                                <line x1="17.5" y1="15" x2="9" y2="15"></line>
+                            </svg>
+                        </div>
+                        <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 0.5rem;">Partnership Approach
+                        </h3>
+                        <p style="color: var(--muted-foreground);">Extended team support for sustainable implementation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="card" style="padding: 3rem; text-align: center;">
+                    <h2 style="font-size: 2.5rem; font-weight: bold; margin-bottom: 1rem;">Ready to Transform Your
+                        Business?</h2>
+                    <p
+                        style="font-size: 1.125rem; color: var(--muted-foreground); max-width: 600px; margin: 0 auto 2rem;">
+                        Let's discuss how Kapna Advisory can help achieve sustainable growth.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+                        <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">Contact Us</a>
+                        <a href="#" onclick="navigateTo('services'); return false;"
+                            class="btn btn-lg btn-outline">Explore Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="servicesPage" class="page">
+        <section class="hero">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 1rem;">
+                        Our <span class="text-gradient-primary">Services</span>
+                    </h1>
+                    <p style="font-size: 1.5rem; color: var(--muted-foreground);">
+                        Comprehensive solutions to drive your business forward
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What We Offer</h2>
+                    <p class="section-subtitle">Professional consulting services tailored to your needs</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="12" y1="8" x2="12" y2="16"></line>
+                                <line x1="8" y1="12" x2="16" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">CFO Advisory & Fractional CFO</h3>
+                        <p class="card-description">Strategic financial leadership and planning for sustainable growth.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>Financial Planning & Analysis</span></li>
+                            <li><span class="feature-dot"></span><span>Fundraising & Investment Strategy</span></li>
+                            <li><span class="feature-dot"></span><span>Cash Flow Management</span></li>
+                            <li><span class="feature-dot"></span><span>Financial Risk Assessment</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 1v6m0 6v6m-9-9h6m6 0h6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">ERP Consulting & Implementation</h3>
+                        <p class="card-description">Digital transformation through strategic ERP solutions.</p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>ERP System Selection</span></li>
+                            <li><span class="feature-dot"></span><span>Implementation & Rollout</span></li>
+                            <li><span class="feature-dot"></span><span>Process Optimization</span></li>
+                            <li><span class="feature-dot"></span><span>Post-Implementation Support</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87m-4-12a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Sustainability & ESG Advisory</h3>
+                        <p class="card-description">Navigate ESG compliance and build sustainable business practices.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>ESG Reporting & Compliance</span></li>
+                            <li><span class="feature-dot"></span><span>IFRS S1/S2 Implementation</span></li>
+                            <li><span class="feature-dot"></span><span>Sustainability Framework</span></li>
+                            <li><span class="feature-dot"></span><span>Impact Measurement</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-icon">
+                            <svg class="icon" style="stroke: white;" viewBox="0 0 24 24">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">Corporate Training & Workshops</h3>
+                        <p class="card-description">Upskill your teams with future-ready capabilities.</p>
+                        <ul class="feature-list">
+                            <li><span class="feature-dot"></span><span>Finance Leadership Training</span></li>
+                            <li><span class="feature-dot"></span><span>Digital Transformation</span></li>
+                            <li><span class="feature-dot"></span><span>Employability Skills</span></li>
+                            <li><span class="feature-dot"></span><span>Custom Workshops</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="card" style="padding: 3rem; text-align: center;">
+                    <h2 style="font-size: 2.5rem; font-weight: bold; margin-bottom: 1rem;">Ready to Get Started?</h2>
+                    <p
+                        style="font-size: 1.125rem; color: var(--muted-foreground); max-width: 600px; margin: 0 auto 2rem;">
+                        Contact us today to discuss how we can help your business grow.
+                    </p>
+                    <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Insights Page -->
+    <div id="insightsPage" class="page">
+        <section class="hero">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 1rem;">
+                        <span class="text-gradient-primary">Insights</span>
+                    </h1>
+                    <p style="font-size: 1.5rem; color: var(--muted-foreground);">
+                        Industry insights, trends, and thought leadership
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="card" style="padding: 3rem; text-align: center;">
+                    <h2 style="font-size: 2rem; font-weight: bold; margin-bottom: 1rem;">Subscribe for Updates</h2>
+                    <p style="font-size: 1.125rem; color: var(--muted-foreground); margin-bottom: 2rem;">
+                        We're preparing valuable insights and resources for you. Subscribe to our newsletter to be
+                        notified when new content is published.
+                    </p>
+
+                    <!-- <form style="max-width: 500px; margin: 0 auto;" action="https://api.web3forms.com/submit"
+                        method="POST">
+                        <input type="hidden" name="access_key" value="9de4b4fc-14a8-46d3-9c6c-e2e322de129d">
+
+
+                        <input type="email" name="email" class="newsletter-input" placeholder="Enter your email address"
+                            required>
+                        <button type="submit" class="btn">Subscribe</button>
+                    </form> -->
+                        <form  style="max-width: 500px; margin: 0 auto;" action="https://api.web3forms.com/submit" method="POST"> 
+  <input type="hidden" name="access_key" value="9eee4b50-2c9e-44e7-957b-7d361f1cd41a">
+  
+  <input class="newsletter-input" type="email" name="email" placeholder="Your email" required>
+  
+  <button type="submit"
+    class="btn"
+    style="padding: 0.5rem 1rem; font-size: 0.875rem;"
+  >Subscribe</button>
+</form>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contactPage" class="page">
+        <section class="hero">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h1 style="font-size: 3rem; font-weight: bold; margin-bottom: 1rem;">
+                        <span class="text-gradient-primary">Contact Us</span>
+                    </h1>
+                    <p style="font-size: 1.5rem; color: var(--muted-foreground);">
+                        Let's discuss how we can help your business grow
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr; gap: 3rem;">
+                    <div class="card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1.5rem;">Get in Touch</h3>
+                        <form action="https://api.web3forms.com/submit" method="POST">
+
+                            <!-- Replace with your Access Key -->
+                            <input type="hidden" name="access_key" value="9de4b4fc-14a8-46d3-9c6c-e2e322de129d">
+
+                            <!-- Form Inputs. Each input must have a name="" attribute -->
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Name</label>
+                            <input class="newsletter-input" type="text" name="name" required>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Email</label>
+                            <input class="newsletter-input" type="email" name="email" required>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Message</label>
+                            <textarea class="newsletter-input" style="width: 100%; min-height: 150px; resize: vertical;"
+                                placeholder="Tell us about your needs" name="message" required></textarea>
+
+                            <button type="submit" class="btn btn-lg" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="card" style="padding: 2rem;">
+                        <h3 style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1.5rem;">Contact Information
+                        </h3>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div class="contact-item">
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                                <a href="mailto:Contactus@Kapnaadvisory.com">Contactus@Kapnaadvisory.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <svg class="icon" viewBox="0 0 24 24">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <span>Singapore</span>
+                            </div>
+                        </div>
+
+                        <!-- <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+                            <h4 style="font-weight: 600; margin-bottom: 1rem;">Business Hours</h4>
+                            <p style="color: var(--muted-foreground); font-size: 0.875rem;">Monday - Friday: 9:00 AM - 6:00 PM SGT</p>
+                            <p style="color: var(--muted-foreground); font-size: 0.875rem;">Saturday - Sunday: Closed</p>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Company Info -->
+                <div class="footer-section">
+                    <div class="logo-container" style="margin-bottom: 1rem;">
+                        <!-- <div class="logo-icon">K</div> -->
+                        <span class="logo-brand-footer">
+                            <img src="brand.jpg" alt="kapna Advisory Logo">
+                            <p class="tagline" style="padding-left: 10px;">UEN : 202536966M</p>
+                        </span>
+                    </div>
+                    <p class="tagline">Strategy in Balance. Growth with Clarity.</p>
+                    <!-- <p class="tagline">Big 4 level expertise at SME-friendly scale and cost.</p> -->
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="navigateTo('about'); return false;">About Us</a></li>
+                        <li><a href="#" onclick="navigateTo('services'); return false;">Services</a></li>
+                        <li><a href="#" onclick="navigateTo('insights'); return false;">Insights</a></li>
+                        <li><a href="#" onclick="navigateTo('contact'); return false;">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="service-list">
+                        <li>CFO Advisory</li>
+                        <li>ERP Implementation</li>
+                        <li>ESG Consulting</li>
+                        <li>Corporate Training</li>
+                        <!-- <li>Business Events</li> -->
+                    </ul>
+                </div>
+
+                <!-- Contact & Newsletter -->
+                <div class="footer-section">
+                    <h3>Stay Connected</h3>
+                    <div class="contact-item linkedin-png">
+                        <img src="mail.png" alt="">
+                        <a href="mailto:Contactus@Kapnaadvisory.com">Contactus@Kapnaadvisory.com</a>
+                    </div>
+                    <div class="contact-item linkedin-png">
+                        <img src="map.png" alt="">
+                        <span>Singapore</span>
+                    </div>
+                    <div class="contact-item linkedin-png">
+                        <img src="linkedin.png" alt="linkedin">
+                       <a href="https://www.linkedin.com/company/kapna-advisory/?viewAsMember=true"> <span>Linkedin</span> </a>
+                    </div>
+
+                    <div style="margin-top: 1rem;">
+                        <p style="font-size: 0.875rem; color: var(--muted-foreground); margin-bottom: 0.5rem;">Subscribe
+                            to Kapna Advisory Insights</p>
+
+                        <form class="newsletter-form" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="9eee4b50-2c9e-44e7-957b-7d361f1cd41a">
+
+                            <input type="email" name="email" class="newsletter-input" placeholder="Your email" required>
+
+                            <button type="submit" class="btn"
+                                style="padding: 0.5rem 1rem; font-size: 0.875rem;">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+                <p class="copyright">© <span id="year"></span> Kapna Pte Ltd. | UEN: 2025XXXXXXK | All rights reserved.</p>
+                <!-- <div class="footer-bottom-links">
+                    <a href="#" onclick="alert('Privacy Policy page'); return false;">Privacy Policy</a>
+                    <a href="#" onclick="alert('Terms of Service page'); return false;">Terms of Service</a>
+                </div> -->
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
